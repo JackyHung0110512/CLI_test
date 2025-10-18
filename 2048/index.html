@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>2048 - Vanilla JS</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="title">
+        <h1>2048</h1>
+        <p class="subtitle">Join the numbers and get to the 2048 tile!</p>
+      </div>
+      <div class="header-right">
+        <div class="scoreboard" aria-hidden="true">
+          <div class="score-box" id="score">
+            <div class="label">Score</div>
+            <div class="value" id="score-value">0</div>
+          </div>
+          <div class="score-box" id="best">
+            <div class="label">Best</div>
+            <div class="value" id="best-value">0</div>
+          </div>
+        </div>
+        <button class="btn" id="restart-btn" aria-label="Restart game">Restart</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="game" id="game" role="application" aria-label="2048 game board. Use arrow keys or WASD to move. Swipe on touch devices. Press R to restart." tabindex="0">
+        <div class="grid" id="grid" aria-hidden="true">
+          <!-- Background cells -->
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+          <div class="grid-row">
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+            <div class="grid-cell"></div>
+          </div>
+        </div>
+        <div class="tiles" id="tiles" aria-live="off"></div>
+
+        <div class="overlay" id="overlay" aria-hidden="true">
+          <div class="message" id="overlay-message">You win!</div>
+          <div class="overlay-buttons">
+            <button class="btn" id="continue-btn">Continue</button>
+            <button class="btn" id="overlay-restart-btn">Restart</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="aria-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+    <footer class="footer">
+      <p>Built with vanilla HTML/CSS/JS.</p>
+    </footer>
+  </div>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
